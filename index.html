@@ -11,7 +11,16 @@
 <link href="/bootstrap.css" rel="stylesheet"/>
 <link href="/jumbotron-narrow.css" rel="stylesheet"/>
 <link href="/style.css" rel="stylesheet"/>
-<title>Srijan Pabbi</title></head><body><div class="container"><div class="header">
+<title>Srijan Pabbi</title><style>
+.pali-mark{display:flex;align-items:center;justify-content:center;gap:10px;width:224px;max-width:100%;padding:24px 12px;background:#102436;border-radius:4px;color:#F4F0ED;font:600 18px/1 Ubuntu,sans-serif;letter-spacing:.02em}
+.pali-mark:hover,.pali-mark:focus{color:white;background:#193952;text-decoration:none}
+.pali-mark svg{width:46px;height:auto;flex:none}
+.pali-role h3{margin:0 0 5px;font-size:20px}
+.pali-role li{margin-bottom:7px}
+.pali-role ul{padding-left:19px}
+.pali-role .dates{font-size:14px;color:#515963;margin-bottom:12px}
+@media(max-width:767px){.vertical-center.about-desc{display:block}.pali-mark{margin:0 auto 20px}.about-desc img,.about-desc iframe{max-width:100%}}
+</style></head><body><div class="container"><div class="header">
 <ul class="nav nav-pills pull-right">
 <li class="nav-item passive"><a class="nav-link" href="/projects/" title="Projects">Projects</a></li>
 <li class="nav-item passive"><a class="nav-link" href="/photography/" title="Photos">Photos</a></li>
@@ -29,16 +38,35 @@
 </div>
 <div class="col-sm-8" itemscope="" itemtype="http://data-vocabulary.org/Person">
 <p class="lead">I'm <span itemprop="name">Srijan Pabbi</span></p>
-<p>A Hardware and Software Developer at <a href="https://www.palitronica.com/" target="_blank">Palitronica Inc.</a> and a Master of Applied Science Graduate from The University of Waterloo, <a href="https://uwaterloo.ca/electrical-computer-engineering/" target="_blank">Department of Electrical and Computer Engineering</a>.</p>
-<p>In my spare time I do photography, skiing and exploring new places</p>
+<p>I’m a Software Developer at <a href="https://www.palitronica.com/">Palitronica Inc.</a>, where I build software for testing electronics. I earned my Master of Applied Science in <a href="https://uwaterloo.ca/electrical-computer-engineering/">Electrical and Computer Engineering</a> at the University of Waterloo.</p>
+<p>Outside work, I enjoy photography, skiing and exploring new places.</p>
 </div>
 </div>
 <div class="newline"></div>
 <div class="row vertical-center about-desc">
 <div class="col-sm-8">
-<p class="lead"><h2>Work Experience</h2></p>
+<h2>Work Experience</h2>
 </div>
 </div>
+<section class="row vertical-center about-desc pali-role" aria-labelledby="palitronica">
+<div class="col-sm-5 paper">
+<a class="pali-mark" href="https://www.palitronica.com/" aria-label="Visit Palitronica">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 56" aria-hidden="true">
+<path fill="#F4F0ED" d="M67.565 20.828h.002l.595.383h.005l-.002.002L70 22.393l-6.873 4.412-.002-.002-1.852 1.19 6.83 4.382H68.1l1.893 1.219-6.873 4.41-.003-.003-28.025 17.987-.093-.152L34.9 56 2.112 34.957l.002-.005L0 33.594l2.434-1.558-.001-.002 6.3-4.044L2.2 23.8l.002-.005L0 22.382l2.456-1.548.001.001L34.925 0l.093.152L35.11 0zm-60.15 12.77 27.572 17.695L62.571 33.59l-5.01-3.216-22.462 14.414-.098-.161-.094.155L12.443 30.37zm17.41-.041 10.177 6.53 10.173-6.527-10.177-6.53zm-8.674-5.567 4.964 3.186 13.792-8.848.097.16.095-.154 13.785 8.845 4.966-3.186-18.851-12.098zM7.44 22.4l5.003 3.21 22.465-14.416.093.153.093-.153 22.469 14.417 5.021-3.221-27.57-17.686z" data-color="1"></path>
+</svg>Palitronica</a>
+</div>
+<div class="col-sm-7 paper">
+<h3 id="palitronica">Software Developer · <a href="https://www.palitronica.com/">Palitronica Inc.</a></h3>
+<p class="dates"><time datetime="2024-01">January 2024</time> – Present</p>
+<p>I design and maintain the software that collects radio-frequency measurements for <a href="https://www.palitronica.com/palitronica-anvil-checkpoint">Anvil Checkpoint</a>. The system uses those measurements to detect counterfeit components and manufacturing defects.</p>
+<ul>
+<li>Improved C/C++ driver reliability with connection monitoring, timeouts and automatic retries.</li>
+<li>Built a hardware-in-the-loop test platform so GitHub Actions can test device software and cloud services against real hardware.</li>
+<li>Maintain the software that tracks calibration and device health, from the hardware drivers to the cloud dashboard.</li>
+<li>Led a project to test multiple circuit boards on one panel. I wrote the motion-control software and adapted the data pipeline to record results for each board.</li>
+</ul>
+</div>
+</section>
 <div class="row vertical-center about-desc">
 <div class="col-sm-5 paper">
 <a href="https://uwaterloo.ca/" target="_blank">
@@ -48,7 +76,7 @@
 <div class="col-sm-7 paper">
 <h4>Department of Electrical and Computer Engineering, University of Waterloo<a href="https://uwaterloo.ca/electrical-computer-engineering/" target="_blank">[link]</a></h4>
 <p style="text-align:justify;">
-<p>Thesis under Prof. Sebastian Fischmeister, on The Statistical Variability Analysis of <a href="https://www.palitronica.com/products/anvil" target="_blank">The Anvil (Hardware Assurance System)</a> <a href="https://www.palitronica.com/" target="_blank">Palitronica Inc.</a></p>
+<p>Thesis under Prof. Sebastian Fischmeister, on The Statistical Variability Analysis of <a href="https://www.palitronica.com/palitronica-anvil-checkpoint" target="_blank">The Anvil (Hardware Assurance System)</a> <a href="https://www.palitronica.com/" target="_blank">Palitronica Inc.</a></p>
 			I worked in The Embedded Software Group with focus on :-
 		   <ul>
 <li> Embedded Design</li>
@@ -74,12 +102,12 @@
 <div class="col-sm-7 paper">
 <h4>Centre for Development of Telematics(C-DOT), Govt. of India <a href="https://www.cdot.in/cdotweb/web/home.php" target="_blank">[link]</a></h4>
 <p style="text-align:justify;">
-		   I am a part of Optical Core Networks Group, and am working on development of optical line cards for CDOT's DWDM System. My main tasks are :-
+		   I worked on optical line cards for C-DOT’s DWDM system in the Optical Core Networks Group. My responsibilities included
 		   <ul>
-<li> Circuit Schematic Design</li>
-<li> Manage PCB CAD with high speed signal integrity constraints </li>
-<li> Design the architecture for Data and Control Path for the SoC</li>
-<li> Test and run the finished board </li>
+<li> Designing circuit schematics</li>
+<li> Managing PCB layout for high-speed signal integrity </li>
+<li> Designing data and control paths for the SoC</li>
+<li> Testing the finished board </li>
 </ul>
 </p>
 </div>
