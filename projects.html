@@ -1,0 +1,184 @@
+---
+permalink: /projects/
+---
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/>
+<meta name="viewport" width="device-width, initial-scale=1.0"/>
+<meta content="Srijan Pabbi | Hardware and Software Developer" name="description"/>
+<meta content="Srijan Pabbi" name="author"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="/logoSP.jpg" rel="icon" type="image/jpeg"/>
+<link href="https://www.w3schools.com/w3css/4/w3.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css?family=Ubuntu" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link href="/bootstrap.css" rel="stylesheet"/>
+<link href="/jumbotron-narrow.css" rel="stylesheet"/>
+<link href="/style.css" rel="stylesheet"/>
+<title>Projects | Srijan Pabbi</title></head><body><div class="container"><div class="header">
+<ul class="nav nav-pills pull-right">
+<li class="nav-item active"><a class="nav-link" href="/projects/" title="Projects">Projects</a></li>
+<li class="nav-item passive"><a class="nav-link" href="/photography/" title="Photos">Photos</a></li>
+<li class="nav-item passive"><a class="nav-link" href="/contact/" title="Contact">Contact</a></li>
+</ul>
+<div>
+<img src="/logoSP.jpg" style="float: left;padding: 8px 0px 0px 0px;height: 30px"/>
+<h3 class="text-muted" style="top: 0px; padding: 0px 0px 0px 30px"><a href="/"> Srijan Pabbi</a></h3>
+</div>
+</div>
+<div class="row vertical-center about-desc">
+<div class="col-sm-6">
+<p align="center" class="lead"><h2>Projects</h2></p>
+</div>
+</div>
+<div class="row vertical-center about-desc">
+<div class="col-sm-12">
+<p align="center" class="lead">
+<h4>By topic:<br/>
+<a href="/projects/#topic_tt">[Talkative Tom]</a>
+		 
+		<a href="/projects/#topic_mathalarm">[Mathematical Alarm Clock]</a>
+		 
+		<a href="/projects/#topic_arduinodaya">[Arduinodaya Project Board]</a>
+</h4>
+</p>
+</div>
+</div>
+<div class="newline"></div>
+<a name="topic_tt"></a>
+<div class="row vertical-center about-desc">
+<div class="col-sm-12"><h3>Talkative Tom</h3></div>
+</div>
+<div class="row vertical-center about-desc">
+<div class="col-sm-12">
+<h4>Voice detection -&gt; Sample and Store -&gt; Instantaneous replay + Voice change</h4>
+<h5>Made by Srijan Pabbi and Anmol Kathuria.</h5>
+<h5>
+<a href="https://srijanpabbi.blogspot.com/2020/01/talkative-tom.html" target="_blank">[Documentation Blog Post]</a>
+	   
+	  <a href="https://github.com/srijanpabbi/Talkative-Tom" target="_blank">[GitHub: Design and Code Files]</a>
+</h5>
+<p style="text-align:justify;">
+		   Talkative Tom is an embedded device that records audio when the user speaks, stores the recorded audio data, and replays it with a modified pitch or a garbled alien voice. It employs an Atmel-Atmega328P/MSP430G2955(Faster Version) micro-controller for all the audio and digital processing jobs. On the board there are tuned analog circuits which perform the task of amplifying the audio signal to desirable levels with minimal noise.
+		</p>
+<p style="text-align:justify;">
+			   The audio data output by the preamplifier is sampled with an ADC and is buffered. The buffers are in ping-pong configuration, which means that the data from one buffer is dumped into a SPI based Flash storage in while the samples are fed into the other. After the user stops speaking the data is retrieved from the SPI flash and keeping the data pipeline same, it is output at a different sample rate to modify the pitch or it is broken pereodically to create a garbled voice. The data bytes are superimposed on a Pulse Width Modulation(PWM) with low pass filter to recreate the analog audio and is given to a power amplifier for output.
+		</p>
+</div>
+</div>
+<div class="row vertical-center about-desc">
+<div class="col-sm-6">
+<p align="center"><img src="/Atmega_tt_poster.jpg" width="300"/></p>
+</div>
+<div class="col-sm-6">
+<p align="center"><img src="/msp430_tt_poster.jpg" width="300"/></p>
+</div>
+</div>
+<div class="row vertical-center about-desc">
+<div class="col-sm-6">
+<p align="center"><img src="/tt_block_diag3.png" width="300"/></p>
+</div>
+<div class="col-sm-6">
+<p align="center"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" frameborder="0" height="200" src="https://www.youtube-nocookie.com/embed/gyCDK4pNFS0?start=2552&amp;end=2643" title="Talkative Tom Demo" width="300"></iframe></p>
+</div>
+</div>
+<div class="newline"></div>
+<a name="topic_mathalarm"></a>
+<div class="row vertical-center about-desc">
+<div class="col-sm-12"><h3>Mathematical Alarm Clock</h3></div>
+</div>
+<div class="row vertical-center about-desc">
+<div class="col-sm-12">
+<h4>Alarm -&gt; Series of Random Math Questions -&gt; Solve -&gt; Wake Up</h4>
+<h5>Made by Srijan Pabbi and Prabhat Gupta.</h5>
+<h5>
+<a href="https://github.com/srijanpabbi/Mathematical-Alarm-Clock-8085-uP-based" target="_blank">[GitHub: Design and Code Files]</a>
+	   
+	</h5>
+<p style="text-align:justify;">
+		   Everyone has used the ordinary alarm clock, it alarms the user at the preset time. Why not make putting off the alarm a more involving task to egage the user in an activity and help them wake up. The mathematical alarm clock is a device that presents a mathematical problem when the alarm goes off. It keeps the track of time using an on board RTC and displays it on the lcd. The Alarm can be set using a keypad provided on the user interface. </p>
+
+<p style="text-align:justify;">
+		   At the time of alarm, a buzzer sounds, and keeps buzzing until the user enters the correct answers one or several randomly generated mathematical problems increasing in difficulty for every wrong answer, as per the setting. Once the user answers the question, the interface unlocks, the device setting and alarm time can be changed. There is no way around it; even if the user removes the power, the alarm clock stores its's state in the battery powered RTC RAM, and prompts the user to solve the question, hence making it impossible to shut off the alarm in any way but the correct answer to the math question.
+		</p>
+<p style="text-align:justify;">
+		The concept for this was tested on a C based microcontroller, and the actual code was written in assembly on the intel's 8085 instruction set. LFSR(Linear Feedback Shift Register) algorithm was used to generate random numbers, and the assembly code including the LCD driving, RTC IO, and general management functionality amounted to more than 1300 lines of instructions.
+		</p>
+<p style="text-align:justify;">
+		Checkout GitHub for the complete assembly code if you have the paitence :)
+		</p>
+</div>
+</div>
+<div class="row vertical-center about-desc">
+<div class="col-sm-6">
+<p align="center"><img src="/mathalmclk_front.jpg" width="300"/></p>
+</div>
+<div class="col-sm-6">
+<p align="center"><img src="/mathalmclk_under.jpg" width="300"/></p>
+</div>
+</div>
+<div class="row vertical-center about-desc">
+<div class="col-sm-6">
+<p align="center"><img src="/Block_Diagram.png" width="300"/></p>
+</div>
+<div class="col-sm-6">
+<p align="center"><iframe allowfullscreen="" frameborder="0" height="200" src="https://www.youtube-nocookie.com/embed/FnkgJ6MPxQ0" width="300"></iframe></p>
+</div>
+</div>
+<div class="newline"></div>
+<a name="topic_arduinodaya"></a>
+<div class="row vertical-center about-desc">
+<div class="col-sm-12"><h3>Arduinodaya Project Board (आर्डविनोदय)</h3></div>
+</div>
+<div class="row vertical-center about-desc">
+<div class="col-sm-12">
+<h4>Think -&gt; Code -&gt; Repeat</h4>
+<h5>Made by Srijan Pabbi and Anmol Kathuria.</h5>
+<h5>
+<a href="https://store.sincgrid.com/index.php?route=product/product&amp;product_id=50" target="_blank">[Product Page]</a>
+	   
+	</h5>
+<p style="text-align:justify;">
+		   Arduinodaya is a pedagogy platform built around the Arduino ecosystem with intention to promote project based learning. For teaching basics of embedded system design and at the same time creating something cool to work on. With a variety of peripherals, numerous projects can be implemented without going through the trouble of circuit design.
+		   
+		   </p>
+<p>uC: Atmega328P (CH340 for Bootloader based programming UART)
+			Mini USB input for Programming and Power.
+		</p>
+<p style="text-align:justify;">
+			   Peripherals:-
+			   <ul style="text-align: left;">
+<li> Nokia 5110 Graphic LCD</li>
+<li> Serial Flash Memory 64MB</li>
+<li> Bluetooth Module</li>
+<li> RTC (Real Time Clock)</li>
+<li> Microphone</li>
+<li> 3W Power Amplifier + Output port</li>
+<li> Buzzer</li>
+<li> Potentiometer</li>
+<li> Indicator LEDs</li>
+<li>  Navigation keys (DPAD)</li>
+</ul>
+</p>
+</div>
+</div>
+<div class="row vertical-center about-desc">
+<div class="col-sm-6">
+<p align="center"><img src="/arduinodaya_webup2.jpg" width="300"/></p>
+</div>
+<div class="col-sm-6">
+<p align="center"><iframe allowfullscreen="" frameborder="0" height="200" src="https://www.youtube-nocookie.com/embed/vGsOeduaeOo" width="300"></iframe></p>
+</div>
+</div>
+<div class="footer">
+<div class="row">
+<div class="col-sm-8">
+<p>
+<small>©Srijan Pabbi</small>
+</p>
+</div>
+<div class="col-sm-4">
+<p class="pull-right"><small><a href="/about/" title="About this site">About this site</a></small></p>
+</div>
+</div>
+</div>
+</div></body></html>
