@@ -12,19 +12,35 @@
 <link href="/jumbotron-narrow.css" rel="stylesheet"/>
 <link href="/style.css" rel="stylesheet"/>
 <title>Srijan Pabbi</title><style>
-.pali-mark{display:flex;align-items:center;justify-content:center;gap:10px;width:224px;max-width:100%;padding:24px 12px;background:#102436;border-radius:4px;color:#F4F0ED;font:600 18px/1 Ubuntu,sans-serif;letter-spacing:.02em}
+.pali-mark{display:flex;align-items:center;justify-content:center;width:144px;height:124px;background:#102436;border-radius:5px}
 .pali-mark:hover,.pali-mark:focus{color:white;background:#193952;text-decoration:none}
-.pali-mark svg{width:46px;height:auto;flex:none}
-.pali-role h3{margin:0 0 5px;font-size:20px}
-.pali-role li{margin-bottom:8px}
-.pali-role .pali-details{margin-top:10px}
-.pali-role h4{font-size:17px;line-height:1.35;margin:20px 0 8px}
-.pali-role p,.pali-role li{text-align:left;line-height:1.52}
-.pali-role .pali-stack{border-top:1px solid #ddd;padding-top:14px;margin:20px 0 0;font-size:15px}
-.pali-role .pali-stack strong{display:block;margin-bottom:4px}
-.pali-role ul{padding-left:19px}
-.pali-role .dates{font-size:14px;color:#515963;margin-bottom:12px}
-@media(max-width:767px){.vertical-center.about-desc{display:block}.pali-mark{margin:0 auto 20px}.about-desc img,.about-desc iframe{max-width:100%}}
+.pali-mark svg{width:88px;height:auto;flex:none}
+.experience h3{margin:0 0 10px;font-size:20px;line-height:1.3}
+.experience h3 a{font-size:16px;white-space:nowrap}
+.experience #palitronica a{font-size:inherit;white-space:normal}
+.experience .brand{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;text-align:center}
+.experience .brand img{display:block;width:auto;height:auto;max-width:100%;max-height:136px;margin:auto}
+.experience .brand a{max-width:100%}
+.experience .brand .caption{max-width:210px;font-size:14px;text-align:center;color:#515963;margin:0}
+.experience .brand .wide{width:190px}
+.experience .brand .small{max-height:92px}
+.experience .row{margin-bottom:0}
+.experience .row p:last-child{margin-bottom:0}
+.experience+.experience{border-top:1px solid #ddd;padding-top:32px}
+.experience{padding-bottom:32px}
+.experience .experience-details ul{margin:8px 0 0}
+.experience .experience-details li:last-child{margin-bottom:0}
+.section-heading{margin:12px 0 30px}
+@media(max-width:767px){.experience .row.vertical-center{display:block}.experience .brand{margin-bottom:20px}.experience .brand img{max-height:110px}.experience h3{font-size:19px}}
+.experience li{margin-bottom:8px}
+.experience .experience-details{margin-top:10px}
+.experience h4{font-size:17px;line-height:1.35;margin:20px 0 8px}
+.experience p,.experience li{text-align:left;line-height:1.52}
+.experience .experience-stack{border-top:1px solid #ddd;padding-top:14px;margin:20px 0 0;font-size:15px}
+.experience .experience-stack strong{display:block;margin-bottom:4px}
+.experience ul{padding-left:19px}
+.experience .dates{font-size:14px;color:#515963;margin-bottom:12px}
+@media(max-width:767px){.vertical-center.about-desc{display:block}.pali-mark{margin:0 auto}.about-desc img,.about-desc iframe{max-width:100%}}
 </style></head><body><div class="container"><div class="header">
 <ul class="nav nav-pills pull-right">
 <li class="nav-item passive"><a class="nav-link" href="/projects/" title="Projects">Projects</a></li>
@@ -47,19 +63,14 @@
 <p>Outside work, I enjoy photography, skiing and exploring new places.</p>
 </div>
 </div>
-<div class="newline"></div>
-<div class="row vertical-center about-desc">
-<div class="col-sm-8">
-<h2>Work Experience</h2>
-</div>
-</div>
-<section class="about-desc pali-role" aria-labelledby="palitronica">
-<div class="row vertical-center about-desc" style="padding-bottom:0">
-<div class="col-sm-5 paper">
+<h2 class="section-heading">Work Experience</h2>
+<section class="about-desc experience" aria-labelledby="palitronica">
+<div class="row vertical-center">
+<div class="col-sm-5 paper brand">
 <a class="pali-mark" href="https://www.palitronica.com/" aria-label="Visit Palitronica">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 56" aria-hidden="true">
 <path fill="#F4F0ED" d="M67.565 20.828h.002l.595.383h.005l-.002.002L70 22.393l-6.873 4.412-.002-.002-1.852 1.19 6.83 4.382H68.1l1.893 1.219-6.873 4.41-.003-.003-28.025 17.987-.093-.152L34.9 56 2.112 34.957l.002-.005L0 33.594l2.434-1.558-.001-.002 6.3-4.044L2.2 23.8l.002-.005L0 22.382l2.456-1.548.001.001L34.925 0l.093.152L35.11 0zm-60.15 12.77 27.572 17.695L62.571 33.59l-5.01-3.216-22.462 14.414-.098-.161-.094.155L12.443 30.37zm17.41-.041 10.177 6.53 10.173-6.527-10.177-6.53zm-8.674-5.567 4.964 3.186 13.792-8.848.097.16.095-.154 13.785 8.845 4.966-3.186-18.851-12.098zM7.44 22.4l5.003 3.21 22.465-14.416.093.153.093-.153 22.469 14.417 5.021-3.221-27.57-17.686z" data-color="1"></path>
-</svg>Palitronica</a>
+</svg></a>
 </div>
 <div class="col-sm-7 paper">
 <h3 id="palitronica">Software Developer · <a href="https://www.palitronica.com/">Palitronica Inc.</a></h3>
@@ -67,7 +78,7 @@
 <p>I work across the full stack on <a href="https://www.palitronica.com/palitronica-anvil-checkpoint">Anvil Checkpoint</a>, Palitronica’s flagship hardware verification system. Anvil uses radio-frequency (RF) measurements to detect counterfeits and manufacturing defects.</p>
 </div>
 </div>
-<div class="pali-details">
+<div class="experience-details">
 <h4>Edge data acquisition and reliability</h4>
 <p>I design and maintain the software that acquires measurements on each Anvil Checkpoint. I’m responsible for keeping it correct and reliable as the system evolves.</p>
 <ul>
@@ -81,145 +92,95 @@
 <h4>Automated testing of multiple boards</h4>
 <p>I led a year-long project worth more than $200,000, coordinated the vendor’s work, and managed hardware and software integration. I completed the project and demonstrated the system at the client’s site.</p>
 <p>I designed the edge application that controls the motion system to measure multiple devices under test (DUTs) on a single panel while meeting operator and equipment safety requirements. I also redesigned and implemented the data structures and processing pipeline to keep each DUT’s measurements separate.</p>
-<p class="pali-stack"><strong>Technologies used</strong>C/C++, C#, .NET, ASP.NET Core, EF Core, Python, SQL, NATS JetStream, Azure IoT Edge, Docker, MinIO/S3, Git, GitHub Actions CI/CD</p>
+<p class="experience-stack"><strong>Technologies used</strong>C/C++, C#, .NET, ASP.NET Core, EF Core, Python, SQL, NATS JetStream, Azure IoT Edge, Docker, MinIO/S3, Git, GitHub Actions CI/CD</p>
 </div>
 </section>
-<div class="row vertical-center about-desc">
-<div class="col-sm-5 paper">
-<a href="https://uwaterloo.ca/" target="_blank">
-<img src="/University_of_Waterloo_seal.svg.png" width="200"/>
-</a>
+<section class="about-desc experience" aria-labelledby="waterloo">
+<div class="row vertical-center">
+<div class="col-sm-5 paper brand"><a href="https://uwaterloo.ca/" target="_blank">
+<img alt="Department of Electrical and Computer Engineering, University of Waterloo" class="seal" src="/University_of_Waterloo_seal.svg.png"/>
+</a></div>
+<div class="col-sm-7 paper"><h3 id="waterloo">Department of Electrical and Computer Engineering, University of Waterloo <a href="https://uwaterloo.ca/electrical-computer-engineering/" target="_blank">[link]</a></h3>
+<p>Thesis under Prof. Sebastian Fischmeister, on The Statistical Variability Analysis of <a href="https://www.palitronica.com/palitronica-anvil-checkpoint" target="_blank">The Anvil (Hardware Assurance System)</a> <a href="https://www.palitronica.com/" target="_blank">Palitronica Inc.</a></p></div>
 </div>
-<div class="col-sm-7 paper">
-<h4>Department of Electrical and Computer Engineering, University of Waterloo<a href="https://uwaterloo.ca/electrical-computer-engineering/" target="_blank">[link]</a></h4>
-<p style="text-align:justify;">
-<p>Thesis under Prof. Sebastian Fischmeister, on The Statistical Variability Analysis of <a href="https://www.palitronica.com/palitronica-anvil-checkpoint" target="_blank">The Anvil (Hardware Assurance System)</a> <a href="https://www.palitronica.com/" target="_blank">Palitronica Inc.</a></p>
-			I worked in The Embedded Software Group with focus on :-
+<div class="experience-details"><h4>I worked in The Embedded Software Group with focus on :-</h4>
 		   <ul>
 <li> Embedded Design</li>
 <li> Data Analysis and Machine Learning </li>
 </ul>
-			Following is my Completed Coursework :-
+			<h4>Following is my Completed Coursework :-</h4>
 		   <ul>
 <li> ECE 606 - Algorithm Design and Analysis</li>
 <li> ECE 650 - Methods and Tools for Software Engineering </li>
 <li> ECE 657A - Data &amp; Knowledge Modelling &amp; Analysis </li>
 <li> MSCI 718 - Statistical Methods for Data Analytics </li>
 <li> CS 658 - Computer Security and Privacy </li>
-</ul>
-</p>
+</ul></div>
+</section>
+<section class="about-desc experience" aria-labelledby="cdot">
+<div class="row vertical-center">
+<div class="col-sm-5 paper brand"><a href="https://www.cdot.in/cdotweb/web/home.php" target="_blank">
+<img alt="Centre for Development of Telematics(C-DOT), Govt. of India" class="seal" src="/cdot_logo.png"/>
+</a></div>
+<div class="col-sm-7 paper"><h3 id="cdot">Centre for Development of Telematics(C-DOT), Govt. of India  <a href="https://www.cdot.in/cdotweb/web/home.php" target="_blank">[link]</a></h3>
+<p>I worked on optical line cards for C-DOT’s DWDM system in the Optical Core Networks Group.</p></div>
 </div>
-</div>
-<div class="row vertical-center about-desc">
-<div class="col-sm-5 paper center">
-<a href="https://www.cdot.in/cdotweb/web/home.php" target="_blank">
-<img height="200" src="/cdot_logo.png"/>
-</a>
-</div>
-<div class="col-sm-7 paper">
-<h4>Centre for Development of Telematics(C-DOT), Govt. of India <a href="https://www.cdot.in/cdotweb/web/home.php" target="_blank">[link]</a></h4>
-<p style="text-align:justify;">
-		   I worked on optical line cards for C-DOT’s DWDM system in the Optical Core Networks Group. My responsibilities included
-		   <ul>
+<div class="experience-details"><h4>My responsibilities included</h4><ul>
 <li> Designing circuit schematics</li>
 <li> Managing PCB layout for high-speed signal integrity </li>
 <li> Designing data and control paths for the SoC</li>
 <li> Testing the finished board </li>
-</ul>
-</p>
+</ul></div>
+</section>
+<section class="about-desc experience" aria-labelledby="mentor-graphics">
+<div class="row vertical-center">
+<div class="col-sm-5 paper brand"><a href="https://www.mentor.com/" target="_blank">
+<img alt="Mentor Graphics Symphony Mixed-Signal Platform" class="wide" src="/mentor_logo.png"/>
+</a></div>
+<div class="col-sm-7 paper"><h3 id="mentor-graphics">Mentor Graphics Symphony Mixed-Signal Platform  <a href="https://www.mentor.com/products/ic_nanometer_design/analog-mixed-signal-verification/symphony-platform" target="_blank">[link]</a></h3>
+<p>Developed a "Signal And Abnormal Exit Handler with Encrypted Stack Trace Dumping" and "Software Message Annotation Infrastructure With Runtime Performance Tracking" in C++ for Symphony Mix Signal Platform.</p></div>
 </div>
+</section>
+<section class="about-desc experience" aria-labelledby="texas-instruments">
+<div class="row vertical-center">
+<div class="col-sm-5 paper brand"><a href="https://www.ti.com/" target="_blank">
+<img alt="Texas Instruments India" class="wide" src="/ti-stk-2c-pos-rgb-logo.png"/>
+</a></div>
+<div class="col-sm-7 paper"><h3 id="texas-instruments">Texas Instruments India </h3>
+<p>Theoretical and Experimental Analysis of Class-D (LSR) Output Filtering Circuitry, at Texas Instruments India (Bangalore): Worked as a Project Trainee in the Low Power Audio Amplifiers Team of TI on a research project for performance benchmarking of the audio amplifier ICs.</p></div>
 </div>
-<div class="row vertical-center about-desc">
-<div class="col-sm-5 paper">
-<a href="https://www.mentor.com/" target="_blank">
-<img src="/mentor_logo.png" width="200"/>
-</a>
+</section>
+<section class="about-desc experience" aria-labelledby="cedt">
+<div class="row vertical-center">
+<div class="col-sm-5 paper brand"><a href="http://cedtnsit.in/" target="_blank">
+<img alt="Center for Electronics Design and Technology" class="wide" src="/cedt_logo.jpg"/>
+</a><p class="caption">Centre for Electronics Design and Technology</p></div>
+<div class="col-sm-7 paper"><h3 id="cedt">Center for Electronics Design and Technology </h3>
+<p>CEDT is a "maker space/open access lab" run by Prof. Dhananjay Gadre at Netaji Subhas Institute of technology (NSIT) New Delhi. Here we work towards making our own projects to get a hands on experience for every step from start to finish. We also make pedagogy material for others to work on and learn, and hold regular workshops at our college for spreading knowledge. The longest continuing program we hold thrice a year is our TI-CEPD summer/winter program, where we try to give a kick start into the world of embedded systems.</p></div>
 </div>
-<div class="col-sm-7 paper">
-<h4>Mentor Graphics Symphony Mixed-Signal Platform <a href="https://www.mentor.com/products/ic_nanometer_design/analog-mixed-signal-verification/symphony-platform" target="_blank">[link]</a></h4>
-<p style="text-align:justify;">
-			   Developed a "Signal And Abnormal Exit Handler with Encrypted Stack Trace Dumping" and "Software Message Annotation Infrastructure With Runtime Performance Tracking" in C++ for Symphony Mix Signal Platform.
-		   </p>
+</section>
+<h2 class="section-heading">Education</h2>
+<section class="about-desc experience" aria-labelledby="nsit">
+<div class="row vertical-center">
+<div class="col-sm-5 paper brand"><a href="http://www.nsit.ac.in/" target="_blank">
+<img alt="Netaji Subhas Institute of Technology, University of Delhi" class="seal" src="/nsit_logo3.png"/>
+</a></div>
+<div class="col-sm-7 paper"><h3 id="nsit">Netaji Subhas Institute of Technology, University of Delhi <a href="http://www.nsit.ac.in/" target="_blank">[link]</a></h3>
+<p>Netaji Subhas Institute of Technology, Formerly known as Delhi Institute of Technology (DIT) falls under the Faculty of Technology of Delhi University. NSIT is one of the premier Technical institutes in India situated in New Delhi. NSIT has consistently been ranked among the TOP 10 in India by various nation wide surveys.</p></div>
 </div>
+</section>
+<h2 class="section-heading">Volunteer Experience</h2>
+<section class="about-desc experience" aria-labelledby="ti-cepd">
+<div class="row vertical-center">
+<div class="col-sm-5 paper brand"><a href="http://cedtnsit.in/" target="_blank">
+<img alt="Texas Instruments Centre for Embedded Product Design" class="small" src="/ticepd_logo.png"/>
+</a><a href="https://university.ti.com/en" target="_blank">
+<img alt="Texas Instruments Centre for Embedded Product Design" class="wide" src="/ti_uni_prog_logo.jpg"/>
+</a></div>
+<div class="col-sm-7 paper"><h3 id="ti-cepd">Texas Instruments Centre for Embedded Product Design </h3>
+<p>This is a summer internship program we hold at TI-CEPD(http://cepd.in/) NSIT, and Teach from scratch the basics of electronics to the beginning of embedded systems to more than a hundred people every program. All the participants are supposed to implement a stand alone project of their choice, and for which we mentor them throughout the process. I Mentored in Beagle Bone Track. Other tracks which were offered are MSP430 and TIVA C.</p></div>
 </div>
-<div class="row vertical-center about-desc">
-<div class="col-sm-5 paper">
-<a href="https://www.ti.com/" target="_blank">
-<img src="/ti-stk-2c-pos-rgb-logo.png" width="200"/>
-</a>
-</div>
-<div class="col-sm-7 paper">
-<h4>Texas Instruments India </h4>
-<p style="text-align:justify;">
-			   Theoretical and Experimental Analysis of Class-D (LSR) Output Filtering Circuitry, at Texas Instruments India (Bangalore): Worked as a Project Trainee in the Low Power Audio Amplifiers Team of TI on a research project for performance benchmarking of the audio amplifier ICs.
-		</p>
-</div>
-</div>
-<div class="row vertical-center about-desc">
-<div class="col-sm-5 paper">
-<div>
-<a href="http://cedtnsit.in/" target="_blank">
-<img src="/cedt_logo.jpg" width="200"/>
-</a>
-</div>
-<div class="row vertical-center about-desc col-sm-10" style="position: relative; float: left">
-<p style="position: relative; font-size: 14px; padding-top: 10px; text-align: center; text-decoration: none; color: #999999">Centre for Electronics Design and Technology</p>
-</div>
-</div>
-<div class="col-sm-7 paper">
-<h4>Center for Electronics Design and Technology </h4>
-<p style="text-align:justify;">
-			   CEDT is a "maker space/open access lab" run by Prof. Dhananjay Gadre at Netaji Subhas Institute of technology (NSIT) New Delhi. Here we work towards making our own projects to get a hands on experience for every step from start to finish. We also make pedagogy material for others to work on and learn, and hold regular workshops at our college for spreading knowledge. The longest continuing program we hold thrice a year is our TI-CEPD summer/winter program, where we try to give a kick start into the world of embedded systems.
-		</p>
-</div>
-</div>
-<div class="newline"></div>
-<div class="row vertical-center about-desc">
-<div class="col-sm-8">
-<p class="lead"><h2>Education</h2></p>
-</div>
-</div>
-<div class="row vertical-center about-desc">
-<div class="col-sm-5 paper">
-<a href="http://www.nsit.ac.in/" target="_blank">
-<img height="150" src="/nsit_logo3.png" width="150"/>
-</a>
-</div>
-<div class="col-sm-7 paper">
-<h4>Netaji Subhas Institute of Technology, University of Delhi<a href="http://www.nsit.ac.in/" target="_blank">[link]</a></h4>
-<p style="text-align:justify;">
-		   Netaji Subhas Institute of Technology, Formerly known as Delhi Institute of Technology (DIT) falls under the Faculty of Technology of Delhi University. NSIT is one of the premier Technical institutes in India situated in New Delhi. NSIT has consistently been ranked among the TOP 10 in India by various nation wide surveys.
-		</p>
-<p style="text-align:justify;">
-</p>
-</div>
-</div>
-<div class="newline"></div>
-<div class="row vertical-center about-desc">
-<div class="col-sm-8">
-<p class="lead"><h2>Volunteer Experience</h2></p>
-</div>
-</div>
-<div class="row vertical-center about-desc">
-<div class="col-sm-5 paper">
-<div>
-<a href="http://cedtnsit.in/" target="_blank">
-<img height="100" src="/ticepd_logo.png"/>
-</a>
-</div>
-<div style="padding-top: 20px">
-<a href="https://university.ti.com/en" target="_blank">
-<img src="/ti_uni_prog_logo.jpg" width="200"/>
-</a>
-</div>
-</div>
-<div class="col-sm-7 paper">
-<h4>Texas Instruments Centre for Embedded Product Design </h4>
-<p style="text-align:justify;">
-			   This is a summer internship program we hold at TI-CEPD(http://cepd.in/) NSIT, and Teach from scratch the basics of electronics to the beginning of embedded systems to more than a hundred people every program. All the participants are supposed to implement a stand alone project of their choice, and for which we mentor them throughout the process. I Mentored in Beagle Bone Track. Other tracks which were offered are MSP430 and TIVA C.
-		</p>
-</div>
-</div>
+</section>
 <div class="footer">
 <div class="row">
 <div class="col-sm-8">
